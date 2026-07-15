@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus | Pomodoro Timer</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-container">
+        <header>
+            <h1>Focus Time</h1>
+        </header>
+        
+        <section class="timer-wrapper" aria-label="Time remaining">
+            <div class="time-display" id="time-display">
+                <span id="minutes">25</span><span class="colon">:</span><span id="seconds">00</span>
+            </div>
+        </section>
+        
+        <section class="controls" aria-label="Timer controls">
+            <button id="play-btn" class="btn play-btn" aria-label="Start timer">Play</button>
+            <button id="pause-btn" class="btn pause-btn" aria-label="Pause timer">Pause</button>
+            <button id="reset-btn" class="btn reset-btn" aria-label="Reset timer">Reset</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
